@@ -252,7 +252,7 @@ Daily Status: Good progress! Keep following your schedule.
 
 
 
-## Conclusion:
+## Analysis:
 
 The SmartLife personal productivity assistant was designed using prompt engineering techniques. Different prompts were created and tested using ChatGPT to demonstrate task management, scheduling, wellness suggestions, study planning, goal tracking, general query assistance, and personalized daily summaries.
 
